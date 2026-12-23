@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="78" viewBox="0 0 120 78">
+  <defs>
+    <linearGradient id="pl" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#C9436A"/>
+      <stop offset=".45" stop-color="#F08AA6"/>
+      <stop offset="1" stop-color="#FFE0E8"/>
+    </linearGradient>
+    <linearGradient id="pl2" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#A82E52"/>
+      <stop offset=".5" stop-color="#E06E90"/>
+      <stop offset="1" stop-color="#FFD2DE"/>
+    </linearGradient>
+    <linearGradient id="lf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3F7F32"/>
+      <stop offset="1" stop-color="#1F4D1C"/>
+    </linearGradient>
+    <radialGradient id="ctr" cx=".5" cy=".9" r=".7">
+      <stop offset="0" stop-color="#FFF0B8"/>
+      <stop offset="1" stop-color="#E8B23C"/>
+    </radialGradient>
+  </defs>
+
+  <!-- pads -->
+  <g fill="url(#lf)" opacity=".9">
+    <ellipse cx="18" cy="70" rx="20" ry="6"/>
+    <ellipse cx="102" cy="70" rx="20" ry="6"/>
+  </g>
+
+  <!-- outer petals -->
+  <g fill="url(#pl2)">
+    <path d="M60 74 C30 70 10 58 4 42 C24 42 46 54 60 74Z"/>
+    <path d="M60 74 C90 70 110 58 116 42 C96 42 74 54 60 74Z"/>
+    <path d="M60 74 C40 66 26 50 24 30 C42 36 56 54 60 74Z"/>
+    <path d="M60 74 C80 66 94 50 96 30 C78 36 64 54 60 74Z"/>
+  </g>
+
+  <!-- inner petals -->
+  <g fill="url(#pl)">
+    <path d="M60 74 C48 62 42 44 46 24 C58 36 64 56 60 74Z"/>
+    <path d="M60 74 C72 62 78 44 74 24 C62 36 56 56 60 74Z"/>
+    <path d="M60 74 C56 56 56 32 60 12 C64 32 64 56 60 74Z"/>
+  </g>
+
+  <!-- seed centre -->
+  <ellipse cx="60" cy="68" rx="9" ry="5" fill="url(#ctr)"/>
+</svg>

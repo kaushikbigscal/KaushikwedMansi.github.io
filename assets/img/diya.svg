@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="150" viewBox="0 0 80 150">
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8A6118"/>
+      <stop offset=".18" stop-color="#E7C274"/>
+      <stop offset=".42" stop-color="#FBEFC4"/>
+      <stop offset=".62" stop-color="#D9A93F"/>
+      <stop offset=".84" stop-color="#9A6E1D"/>
+      <stop offset="1" stop-color="#6E4D12"/>
+    </linearGradient>
+    <linearGradient id="brass2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6E4D12"/>
+      <stop offset=".3" stop-color="#D8AC4A"/>
+      <stop offset=".55" stop-color="#F6E3AE"/>
+      <stop offset="1" stop-color="#8A6118"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <!-- tall stand -->
+    <ellipse cx="40" cy="144" rx="26" ry="6" fill="url(#brass)"/>
+    <path d="M22 144 q18 -8 36 0 q-6 -10 -18 -10 q-12 0 -18 10z" fill="url(#brass2)"/>
+    <rect x="35" y="86" width="10" height="52" rx="3" fill="url(#brass)"/>
+    <ellipse cx="40" cy="118" rx="13" ry="5" fill="url(#brass2)"/>
+    <ellipse cx="40" cy="100" rx="9" ry="4" fill="url(#brass2)"/>
+    <!-- oil bowl -->
+    <path d="M12 74 q28 24 56 0 q-4 16 -28 16 q-24 0 -28 -16z" fill="url(#brass)"/>
+    <ellipse cx="40" cy="74" rx="28" ry="9" fill="url(#brass2)"/>
+    <ellipse cx="40" cy="74" rx="21" ry="6" fill="#6B3D0C" opacity=".55"/>
+    <!-- wick -->
+    <path d="M40 70 l0 -8" stroke="#3A2206" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

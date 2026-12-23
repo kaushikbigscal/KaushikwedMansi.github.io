@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="120" viewBox="0 0 240 120">
+  <defs>
+    <radialGradient id="mar" cx=".35" cy=".3" r=".8">
+      <stop offset="0" stop-color="#FFD66B"/>
+      <stop offset=".55" stop-color="#F2A33C"/>
+      <stop offset="1" stop-color="#C96A13"/>
+    </radialGradient>
+    <radialGradient id="mar2" cx=".35" cy=".3" r=".8">
+      <stop offset="0" stop-color="#FFF0C8"/>
+      <stop offset=".55" stop-color="#F6D27A"/>
+      <stop offset="1" stop-color="#C79A32"/>
+    </radialGradient>
+    <radialGradient id="red" cx=".35" cy=".3" r=".8">
+      <stop offset="0" stop-color="#FF9C8E"/>
+      <stop offset=".55" stop-color="#E05543"/>
+      <stop offset="1" stop-color="#A32A1C"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4E8C3A"/>
+      <stop offset=".6" stop-color="#2F6B22"/>
+      <stop offset="1" stop-color="#1C4716"/>
+    </linearGradient>
+    <linearGradient id="rope" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3C7A2A"/>
+      <stop offset=".5" stop-color="#55A13C"/>
+      <stop offset="1" stop-color="#3C7A2A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- hanging swag rope -->
+  <path d="M0 10 Q60 52 120 12 Q180 52 240 10" fill="none" stroke="url(#rope)" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- mango leaves along the swag -->
+  <g fill="url(#leaf)">
+    <path d="M16 20c7 2 11 11 9 22-9-3-13-12-9-22z"/>
+    <path d="M40 31c7 3 10 13 7 23-9-4-12-13-7-23z"/>
+    <path d="M66 38c7 3 9 13 6 23-9-4-11-13-6-23z"/>
+    <path d="M94 38c-7 3-9 13-6 23 9-4 11-13 6-23z"/>
+    <path d="M120 28c-7 2-11 11-9 22 9-3 13-12 9-22z"/>
+    <path d="M136 20c7 2 11 11 9 22-9-3-13-12-9-22z"/>
+    <path d="M160 31c7 3 10 13 7 23-9-4-12-13-7-23z"/>
+    <path d="M186 38c7 3 9 13 6 23-9-4-11-13-6-23z"/>
+    <path d="M214 38c-7 3-9 13-6 23 9-4 11-13 6-23z"/>
+    <path d="M238 28c-7 2-11 11-9 22 9-3 13-12 9-22z"/>
+  </g>
+
+  <!-- marigold strands -->
+  <g>
+    <g>
+      <circle cx="24" cy="30" r="7" fill="url(#mar)"/>
+      <circle cx="24" cy="44" r="6.2" fill="url(#mar2)"/>
+      <circle cx="24" cy="57" r="5.6" fill="url(#red)"/>
+      <circle cx="24" cy="68" r="4.6" fill="url(#mar)"/>
+      <circle cx="24" cy="77" r="3.4" fill="url(#mar2)"/>
+    </g>
+    <g>
+      <circle cx="52" cy="44" r="7.4" fill="url(#mar2)"/>
+      <circle cx="52" cy="59" r="6.4" fill="url(#mar)"/>
+      <circle cx="52" cy="73" r="5.4" fill="url(#mar2)"/>
+      <circle cx="52" cy="85" r="4.4" fill="url(#red)"/>
+      <circle cx="52" cy="95" r="3.2" fill="url(#mar)"/>
+    </g>
+    <g>
+      <circle cx="80" cy="48" r="7" fill="url(#red)"/>
+      <circle cx="80" cy="62" r="6.2" fill="url(#mar)"/>
+      <circle cx="80" cy="75" r="5.4" fill="url(#mar2)"/>
+      <circle cx="80" cy="86" r="4.2" fill="url(#mar)"/>
+    </g>
+    <g>
+      <circle cx="108" cy="36" r="7.2" fill="url(#mar)"/>
+      <circle cx="108" cy="51" r="6.2" fill="url(#mar2)"/>
+      <circle cx="108" cy="64" r="5.2" fill="url(#red)"/>
+      <circle cx="108" cy="75" r="4.2" fill="url(#mar)"/>
+      <circle cx="108" cy="84" r="3" fill="url(#mar2)"/>
+    </g>
+    <g>
+      <circle cx="144" cy="30" r="7" fill="url(#mar2)"/>
+      <circle cx="144" cy="44" r="6.2" fill="url(#mar)"/>
+      <circle cx="144" cy="57" r="5.6" fill="url(#mar2)"/>
+      <circle cx="144" cy="68" r="4.6" fill="url(#red)"/>
+      <circle cx="144" cy="77" r="3.4" fill="url(#mar)"/>
+    </g>
+    <g>
+      <circle cx="172" cy="44" r="7.4" fill="url(#mar)"/>
+      <circle cx="172" cy="59" r="6.4" fill="url(#mar2)"/>
+      <circle cx="172" cy="73" r="5.4" fill="url(#mar)"/>
+      <circle cx="172" cy="85" r="4.4" fill="url(#mar2)"/>
+      <circle cx="172" cy="95" r="3.2" fill="url(#red)"/>
+    </g>
+    <g>
+      <circle cx="200" cy="48" r="7" fill="url(#mar2)"/>
+      <circle cx="200" cy="62" r="6.2" fill="url(#red)"/>
+      <circle cx="200" cy="75" r="5.4" fill="url(#mar)"/>
+      <circle cx="200" cy="86" r="4.2" fill="url(#mar2)"/>
+    </g>
+    <g>
+      <circle cx="228" cy="36" r="7.2" fill="url(#red)"/>
+      <circle cx="228" cy="51" r="6.2" fill="url(#mar)"/>
+      <circle cx="228" cy="64" r="5.2" fill="url(#mar2)"/>
+      <circle cx="228" cy="75" r="4.2" fill="url(#mar)"/>
+      <circle cx="228" cy="84" r="3" fill="url(#mar2)"/>
+    </g>
+  </g>
+</svg>
